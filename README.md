@@ -15,6 +15,7 @@ o processo e os aprendizados.
 |---|---------|---------|
 | 01 | [Brute Force com Medusa/Hydra](./01-brute-force-medusa-hydra) | Kali Linux, Medusa, Metasploitable2, ataques de senha, mitigação |
 | 02 | [Malware Simulado em Python](./02-malware-simulado-python) | Ransomware, Keylogger, criptografia, defesa e proteção |
+| 03 | [GuardAI — DIO Agent de Cibersegurança](https://github.com/heyjuliocesar/guardai-dio-agent) | Agente de IA, análise de vulnerabilidades, MITRE ATT&CK, trilha de estudos |
 
 ## 🧰 Sobre este portfólio
 
